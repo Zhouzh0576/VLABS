@@ -1,4 +1,4 @@
-# 基于机器视觉的激光指向定位系统
+# VLABS：基于机器视觉的激光指向与回差抑制系统
 
 > A vision-guided laser pointing system: A4 auto-detection, 8-shape recognition, locally-weighted calibration, backlash-aware control, and reset-triggered repeatable demos.
 
@@ -58,7 +58,7 @@ flowchart LR
 ## 目录结构
 
 ```
-laser-aiming/
+VLABS/
 ├── README.md                    本文件
 ├── LICENSE                      MIT
 ├── requirements.txt             Python 依赖
