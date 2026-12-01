@@ -1,4 +1,4 @@
-# Vision-Guided Laser Pointing System
+# VLABS: Vision-guided Laser Aiming with Backlash Suppression
 
 > A low-cost closed-loop laser pointing system built around a top-down camera and an STM32F103: A4 auto-detection, 8-shape recognition, locally-weighted calibration, backlash-aware motion control, and reset-triggered repeatable demos. [中文版](README_zh.md)
 
@@ -78,7 +78,7 @@ flowchart LR
 ## Repository Layout
 
 ```
-laser-aiming/
+VLABS/
 ├── README.md                    This file
 ├── README_zh.md                 Chinese version
 ├── LICENSE                      MIT
