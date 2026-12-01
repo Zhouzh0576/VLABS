@@ -1,0 +1,478 @@
+{
+  "stamp": "2026-11-29 21:19:23",
+  "tag": "onepass",
+  "home": [
+    18.0,
+    -21.0
+  ],
+  "paper_quad": [
+    [
+      264.0,
+      75.0
+    ],
+    [
+      1065.0,
+      100.0
+    ],
+    [
+      1031.0,
+      680.0
+    ],
+    [
+      242.0,
+      630.0
+    ]
+  ],
+  "paper_width_px": 796.0,
+  "px_per_mm": 0.3731,
+  "shapes": [
+    {
+      "i": 1,
+      "center": [
+        335.2,
+        241.2
+      ],
+      "area": 479.5
+    },
+    {
+      "i": 2,
+      "center": [
+        561.3,
+        228.6
+      ],
+      "area": 481.0
+    },
+    {
+      "i": 3,
+      "center": [
+        862.8,
+        212.5
+      ],
+      "area": 604.0
+    },
+    {
+      "i": 4,
+      "center": [
+        397.2,
+        314.6
+      ],
+      "area": 827.0
+    },
+    {
+      "i": 5,
+      "center": [
+        675.9,
+        446.2
+      ],
+      "area": 1223.0
+    },
+    {
+      "i": 6,
+      "center": [
+        594.5,
+        560.0
+      ],
+      "area": 825.0
+    },
+    {
+      "i": 7,
+      "center": [
+        797.2,
+        549.0
+      ],
+      "area": 554.0
+    },
+    {
+      "i": 8,
+      "center": [
+        935.5,
+        536.6
+      ],
+      "area": 417.5
+    }
+  ],
+  "model": {
+    "method": "locally-weighted-quadratic",
+    "n_samples": 48,
+    "step_deg": 3.0,
+    "step_px": 72.35,
+    "loocv_final": {
+      "rms": 9.492604063143704,
+      "max": 29.552483815702836,
+      "median": 5.3292700419558745,
+      "n": 48
+    }
+  },
+  "aim_tol_px": 20.0,
+  "aim_refine_px": 10.0,
+  "hold_s": 0.5,
+  "targets": [
+    {
+      "i": 1,
+      "target": [
+        335.23,
+        241.2
+      ],
+      "initial_angle": [
+        29.5,
+        -12.67
+      ],
+      "final_angle": [
+        29.5,
+        -12.67
+      ],
+      "final_spot": [
+        341.62,
+        246.38
+      ],
+      "extrapolation_px": 32.2,
+      "history": [
+        {
+          "k": 0,
+          "spot": [
+            341.62,
+            246.38
+          ],
+          "err": 8.23,
+          "angle": [
+            29.5,
+            -12.67
+          ]
+        }
+      ],
+      "final_err": 8.23,
+      "n_corrections": 0,
+      "time_move": 1.0,
+      "time_correct": 0.46,
+      "time_hold": 0.5,
+      "time_total": 1.99,
+      "tol": 20.0,
+      "refine": 10.0,
+      "ok": true,
+      "locked": true
+    },
+    {
+      "i": 2,
+      "target": [
+        561.33,
+        228.61
+      ],
+      "initial_angle": [
+        21.73,
+        -14.16
+      ],
+      "final_angle": [
+        21.73,
+        -14.16
+      ],
+      "final_spot": [
+        568.0,
+        231.5
+      ],
+      "extrapolation_px": 37.4,
+      "history": [
+        {
+          "k": 0,
+          "spot": [
+            568.0,
+            231.5
+          ],
+          "err": 7.27,
+          "angle": [
+            21.73,
+            -14.16
+          ]
+        }
+      ],
+      "final_err": 7.27,
+      "n_corrections": 0,
+      "time_move": 0.93,
+      "time_correct": 0.45,
+      "time_hold": 0.5,
+      "time_total": 1.92,
+      "tol": 20.0,
+      "refine": 10.0,
+      "ok": true,
+      "locked": true
+    },
+    {
+      "i": 3,
+      "target": [
+        862.8,
+        212.55
+      ],
+      "initial_angle": [
+        8.07,
+        -14.95
+      ],
+      "final_angle": [
+        8.07,
+        -14.95
+      ],
+      "final_spot": [
+        870.5,
+        218.5
+      ],
+      "extrapolation_px": 13.2,
+      "history": [
+        {
+          "k": 0,
+          "spot": [
+            870.5,
+            218.5
+          ],
+          "err": 9.73,
+          "angle": [
+            8.07,
+            -14.95
+          ]
+        }
+      ],
+      "final_err": 9.73,
+      "n_corrections": 0,
+      "time_move": 1.28,
+      "time_correct": 0.44,
+      "time_hold": 0.5,
+      "time_total": 2.25,
+      "tol": 20.0,
+      "refine": 10.0,
+      "ok": true,
+      "locked": true
+    },
+    {
+      "i": 4,
+      "target": [
+        397.25,
+        314.56
+      ],
+      "initial_angle": [
+        29.22,
+        -15.45
+      ],
+      "final_angle": [
+        29.22,
+        -15.45
+      ],
+      "final_spot": [
+        383.4,
+        316.49
+      ],
+      "extrapolation_px": 14.8,
+      "history": [
+        {
+          "k": 0,
+          "spot": [
+            383.4,
+            316.49
+          ],
+          "err": 13.99,
+          "angle": [
+            29.22,
+            -15.45
+          ]
+        }
+      ],
+      "final_err": 13.99,
+      "n_corrections": 0,
+      "time_move": 1.5,
+      "time_correct": 0.6,
+      "time_hold": 0.5,
+      "time_total": 2.64,
+      "tol": 20.0,
+      "refine": 10.0,
+      "ok": true,
+      "locked": false
+    },
+    {
+      "i": 5,
+      "target": [
+        675.93,
+        446.19
+      ],
+      "initial_angle": [
+        20.74,
+        -23.11
+      ],
+      "final_angle": [
+        20.74,
+        -23.11
+      ],
+      "final_spot": [
+        675.97,
+        450.78
+      ],
+      "extrapolation_px": 47.0,
+      "history": [
+        {
+          "k": 0,
+          "spot": [
+            675.97,
+            450.78
+          ],
+          "err": 4.58,
+          "angle": [
+            20.74,
+            -23.11
+          ]
+        }
+      ],
+      "final_err": 4.58,
+      "n_corrections": 0,
+      "time_move": 1.18,
+      "time_correct": 0.5,
+      "time_hold": 0.5,
+      "time_total": 2.21,
+      "tol": 20.0,
+      "refine": 10.0,
+      "ok": true,
+      "locked": true
+    },
+    {
+      "i": 6,
+      "target": [
+        594.5,
+        560.0
+      ],
+      "initial_angle": [
+        27.69,
+        -26.72
+      ],
+      "final_angle": [
+        27.69,
+        -26.72
+      ],
+      "final_spot": [
+        581.5,
+        563.0
+      ],
+      "extrapolation_px": 25.4,
+      "history": [
+        {
+          "k": 0,
+          "spot": [
+            581.5,
+            563.0
+          ],
+          "err": 13.34,
+          "angle": [
+            27.69,
+            -26.72
+          ]
+        }
+      ],
+      "final_err": 13.34,
+      "n_corrections": 0,
+      "time_move": 0.78,
+      "time_correct": 0.46,
+      "time_hold": 0.5,
+      "time_total": 1.77,
+      "tol": 20.0,
+      "refine": 10.0,
+      "ok": true,
+      "locked": false
+    },
+    {
+      "i": 7,
+      "target": [
+        797.16,
+        549.03
+      ],
+      "initial_angle": [
+        15.34,
+        -28.96
+      ],
+      "final_angle": [
+        15.34,
+        -28.96
+      ],
+      "final_spot": [
+        807.0,
+        549.5
+      ],
+      "extrapolation_px": 43.4,
+      "history": [
+        {
+          "k": 0,
+          "spot": [
+            807.0,
+            549.5
+          ],
+          "err": 9.85,
+          "angle": [
+            15.34,
+            -28.96
+          ]
+        }
+      ],
+      "final_err": 9.85,
+      "n_corrections": 0,
+      "time_move": 1.23,
+      "time_correct": 0.44,
+      "time_hold": 0.5,
+      "time_total": 2.2,
+      "tol": 20.0,
+      "refine": 10.0,
+      "ok": true,
+      "locked": true
+    },
+    {
+      "i": 8,
+      "target": [
+        935.5,
+        536.55
+      ],
+      "initial_angle": [
+        5.06,
+        -29.25
+      ],
+      "final_angle": [
+        5.06,
+        -29.25
+      ],
+      "final_spot": [
+        931.5,
+        531.5
+      ],
+      "extrapolation_px": 35.5,
+      "history": [
+        {
+          "k": 0,
+          "spot": [
+            931.5,
+            531.5
+          ],
+          "err": 6.44,
+          "angle": [
+            5.06,
+            -29.25
+          ]
+        }
+      ],
+      "final_err": 6.44,
+      "n_corrections": 0,
+      "time_move": 1.08,
+      "time_correct": 0.44,
+      "time_hold": 0.5,
+      "time_total": 2.06,
+      "tol": 20.0,
+      "refine": 10.0,
+      "ok": true,
+      "locked": true
+    }
+  ],
+  "summary": {
+    "success": 8,
+    "total": 8,
+    "locked_center": 6,
+    "success_rate": 1.0,
+    "locked_rate": 0.75,
+    "err_mean_px": 9.18,
+    "err_max_px": 13.99,
+    "err_mean_mm": 3.42,
+    "target_time_mean_s": 2.13,
+    "total_time_s": 23.41,
+    "corrections_mean": 0.0,
+    "serial_sent": 409,
+    "serial_ack": "O"
+  }
+}
